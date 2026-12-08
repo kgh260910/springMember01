@@ -8,5 +8,7 @@
 </head>
 <body>
 
+	<h3>This page is SIGN_UP_OK</h3>
+
 </body>
 </html>

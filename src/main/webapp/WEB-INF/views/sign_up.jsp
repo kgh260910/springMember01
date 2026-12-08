@@ -16,7 +16,7 @@
 		PW: <input type="password" name="m_pw"> <br>
 		MAIL: <input type="text" name="m_mail"> <br>
 		PHONE: <input type="text" name="m_phone"> <br>
-		<input type="submit" value="SIGNUP">
+		<input type="submit" value="SIGN UP">
 		
 	</form>
 

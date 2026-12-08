@@ -20,6 +20,8 @@ public class MemberController {
 	}
 
 	@RequestMapping("/signUpConfirm")
+	// sign_up.jsp에서 보낸 파라미터들을 memberDto에 담았습니다.
+	// 담기위해 MemberDto에서 멤버필드와 setter를 만들어 두어야합니다.
 	public String signUpConfirm(MemberDto memberDto) {
 		
 //		System.out.println(memberDto.getM_id());
@@ -30,6 +32,21 @@ public class MemberController {
 		memberService.signUpConfirm(memberDto);
 		
 		return "sign_up_ok";
+	}
+	
+	// 회원로그인
+	@RequestMapping("/signin")
+	public String signIn() {
+		
+		return "sign_in";
+	}
+	
+	@RequestMapping("/signInConfirm")
+	public String signInConfirm(MemberDto memberDto) {
+		
+		memberService.signInConfirm(memberDto);
+		
+		return "sign_in_ok";
 	}
 	
 	/*
